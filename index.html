@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xinyu Cui</title>
+<meta name="claude:search" content="A simple academic homepage for a finance lecturer in the style of a Google Sites faculty page. A blue banner with the name, a photo beside a short welcome, then contact links, publications, working papers and teaching as plain lists on white.">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  plain, tidy, like a Google Sites faculty page
+   IDEA   banner header, then one long column of text and lists
+   PICTURE the banner and a small round photo by the welcome text
+   COLOUR & TYPE  deep sea blue banner, white page, dark text; Open Sans
+   LAYOUT  760px column, simple headings, bulleted paper lists */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15181b);--ink:light-dark(#212121,#e4e6e8);--mute:light-dark(#5f6368,#9aa0a6);--rule:light-dark(#e3e5e8,#2c3136);--link:light-dark(#1a5fa8,#8ab4f8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Open Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.col{max-width:780px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.banner{height:clamp(150px,22vw,220px);display:flex;align-items:flex-end;background:linear-gradient(180deg,#8fbde6 0%,#5f9ccf 45%,#2f6b9f 100%);position:relative;overflow:hidden}
+.banner::after{content:"";position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(180deg,rgba(20,60,100,0),rgba(15,45,80,.55))}
+.banner h1{position:relative;z-index:1;margin:0;padding-bottom:22px;color:#fff;font-size:clamp(32px,5.5vw,46px);font-weight:700;line-height:1.1;text-shadow:0 2px 12px rgba(0,0,0,.25)}
+</style>
+<header class="banner"><div class="col" style="width:100%"><h1>Xinyu Cui</h1></div></header>
+
+<style>
+.intro{display:grid;grid-template-columns:150px minmax(0,1fr);gap:28px;align-items:center;padding:36px 0 8px}
+.intro img{width:150px;height:150px;border-radius:50%;object-fit:cover;display:block}
+.intro p{margin:0 0 10px}
+.links{margin:6px 0 0;font-size:15px}
+.links a{white-space:nowrap}
+.links span{color:var(--mute);margin:0 6px}
+@media(max-width:600px){.intro{grid-template-columns:minmax(0,1fr);text-align:center}.intro img{margin:0 auto}}
+</style>
+<section class="col intro">
+  <img src="photo.jpg" alt="Xinyu Cui" width="150" height="150">
+  <div>
+    <p>Welcome! I am a Lecturer (Assistant Professor) in Finance at the <a href="https://www.bristol.ac.uk/business-school/">University of Bristol Business School</a>.</p>
+    <p>My research interests include empirical asset pricing, demand systems, institutional investors and political finance.</p>
+    <p class="links"><a href="mailto:xinyu.cui@bristol.ac.uk">Email</a><span>|</span><a href="https://www.bristol.ac.uk/people/person/Xinyu-Cui-2e384a16-9e96-4e44-ae8d-7a8e0ee2662c/">University profile</a><span>|</span><a href="CV_Xinyu_Cui_2026.pdf">CV</a><span>|</span><a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3286993">SSRN</a><span>|</span><a href="https://www.linkedin.com/in/xinyu-cui-b56932149/">LinkedIn</a></p>
+  </div>
+</section>
+
+<style>
+section.s{padding:22px 0 4px}
+h2{font-size:24px;font-weight:700;margin:0 0 14px;padding-bottom:8px;border-bottom:1px solid var(--rule)}
+.papers{margin:0;padding-left:20px}
+.papers>li{margin:0 0 18px}
+.papers .ti{font-weight:600}
+.papers .au{color:var(--mute)}
+.papers .sum{margin:4px 0 0;font-size:15px}
+.papers .sum b{font-weight:600}
+</style>
+<section class="col s">
+  <h2>Publications</h2>
+  <ul class="papers">
+    <li><a class="ti" href="https://doi.org/10.1287/mnsc.2023.4877">On the Other Side of Hedge Fund Equity Trades</a> <span class="au">(with Olga Kolokolova and George Jiaguo Wang)</span><br><b><i>Management Science</i></b>, 2024, 70(6), 3684–3710. [<a href="https://doi.org/10.1287/mnsc.2023.4877">DOI</a>] [<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3304606">SSRN</a>]
+      <p class="sum"><b>Headline summary.</b> Quasi-indexers are the systematic counterparties of hedge fund equity trades. They supply alpha to hedge funds because they want beta.</p></li>
+    <li><a class="ti" href="https://www.sciencedirect.com/science/article/pii/S0929119925000331">Do Hedge Funds Still Manipulate Stock Prices?</a> <span class="au">(with Olga Kolokolova)</span><br><b><i>Journal of Corporate Finance</i></b>, 2025, 92, 102765. [<a href="https://doi.org/10.1016/j.jcorpfin.2025.102765">DOI</a>] [<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3836186">SSRN</a>]
+      <p class="sum"><b>Headline summary.</b> Hedge fund stock price manipulation becomes largely insignificant after the publication of Ben-David et al. (2013, <i>Journal of Finance</i>).</p></li>
+  </ul>
+</section>
+
+<section class="col s">
+  <h2>Working Papers</h2>
+  <ul class="papers">
+    <li><span class="ti">Hidden Costs of Workplace Safety Violations: Evidence from Mergers and Acquisitions</span> <span class="au">(with Fangming Xu, Qimeng Zhang and Liyi Zheng)</span><br><b>R&amp;R, <i>Review of Corporate Finance Studies</i></b></li>
+    <li><span class="ti">Inelastic by Construction: Consolidated Portfolios and the Measurement of Demand Elasticities</span> <span class="au">(with Yanyu Liu and Raman Uppal)</span></li>
+    <li><a class="ti" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7799641">Elastic Allocations, Inelastic Stocks: Where Rule-Based Capital Responds to Prices</a> <span class="au">(with Yanyu Liu and Raman Uppal)</span></li>
+    <li><a class="ti" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7800743">Taking Sides: Mutual Fund Campaign Contributions and Partisan Investor Flows</a> <span class="au">(with Olga Kolokolova and Yanyu Liu)</span></li>
+    <li><a class="ti" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5788902">Trading Concentration and the Daily Price of Beta Risk</a> <span class="au">(with Ruonan Fu and Zeming Li)</span></li>
+    <li><a class="ti" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3426553">Do Outflows Drive Hedge Fund Stock-Picking Skills?</a> <span class="au">(with Olga Kolokolova)</span>
+      <p class="sum"><b>Media coverage.</b> <a href="https://www.bloombergquint.com/markets/hedge-fund-traders-get-better-in-existential-panics-study-says">Bloomberg</a>, <a href="https://www.institutionalinvestor.com/article/2bswclu279qkovl1p27ls/portfolio/what-happens-when-hedge-funds-are-under-the-gun">Institutional Investor</a>, <a href="https://hedgenordic.com/2019/07/hedge-funds-make-better-decisions-under-pressure/">HedgeNordic</a></p></li>
+  </ul>
+</section>
+
+<section class="col s">
+  <h2>Teaching</h2>
+  <ul class="papers">
+    <li>Asset Markets (BSc Finance, Year 2), Unit Director</li>
+    <li>Quantitative Methods for Finance (MSc Finance and Investment), Unit Director</li>
+  </ul>
+</section>
+
+<style>
+.ct p{margin:0 0 4px}
+footer{margin-top:36px;padding:20px;border-top:1px solid var(--rule);text-align:center;color:var(--mute);font-size:13px}
+</style>
+<section id="contact" class="col s ct">
+  <h2>Contact</h2>
+  <p>School of Accounting and Finance, University of Bristol Business School</p>
+  <p>Email: xinyu.cui@bristol.ac.uk</p>
+  <p>University profile: <a href="https://www.bristol.ac.uk/people/person/Xinyu-Cui-2e384a16-9e96-4e44-ae8d-7a8e0ee2662c/">bristol.ac.uk</a></p>
+</section>
+<footer>© 2026 Xinyu Cui</footer>
+</body>
+</html>
